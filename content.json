@@ -1,0 +1,222 @@
+{
+"en": {
+  "brand_name": "Nano Shark",
+
+  "nav_home": "Home",
+  "nav_about": "About Us",
+
+  "hero_title": "We protect your furniture with nano technology…",
+  "hero_subtitle": "So it stays clean, safe, and looking brand new for years.",
+  "hero_desc": "Smart, long-lasting protection without changing the look or texture.",
+
+  "services_title": "Nano Shark Services",
+  "services_intro": "At Nano Shark, we provide complete solutions for cleaning, sanitizing, and protecting furniture using the latest German Nano Coating technology.",
+
+  "service1_title": "Deep Cleaning & Professional Drying",
+  "service1_desc": "Removal of deep stains, grease, and unwanted odors while restoring furniture to a like-new appearance.",
+
+  "service2_title": "Nano Protection (Nano Coating)",
+  "service2_desc": "Application of an invisible nano layer that creates a protective shield against liquids, stains, dust, and odors while preserving color and texture.",
+
+  "service3_title": "Safe Sanitization & Disinfection",
+  "service3_desc": "Comprehensive sanitization to eliminate bacteria and germs using safe, certified materials—ideal for homes with children or pets.",
+
+  "service4_title": "Fabric & Leather Surface Protection",
+  "service4_desc": "Specialized protection for sofas, carpets, mattresses, curtains, chairs, car seats, and all fabric and leather surfaces.",
+
+  "service5_title": "Wood & Marble Sealing and Protection",
+  "service5_desc": "Protection of solid surfaces from liquids and stains while extending lifespan and preserving their natural appearance.",
+
+    "service6_title": "Contact us and we'll reach you wherever you are",
+  "service6_desc": "We provide our services with precision and professionalism within the United Arab Emirates.",
+  "faq_title": "Frequently Asked Questions",
+
+  "faq_q1": "What is Nano Coating?",
+  "faq_a1": "Nano coating is an invisible protective layer applied to fabrics and surfaces, forming a shield that prevents liquid, stain, and dust absorption, making cleaning much easier.",
+
+  "faq_q2": "Does nano coating change the color or texture of furniture?",
+  "faq_a2": "No. The layer is 100% transparent and does not affect color, softness, or overall appearance.",
+
+  "faq_q3": "How long does the protection last?",
+  "faq_a3": "Nano protection lasts up to 3 years or more, depending on usage and environment.",
+
+  "faq_q4": "Is nano coating safe for children and pets?",
+  "faq_a4": "Yes. The materials used are organic, safe, and free from harmful substances.",
+
+  "faq_q5": "What’s the difference between regular cleaning and nano coating?",
+  "faq_a5": "Regular cleaning removes existing dirt only, while nano coating prevents stains and dirt from forming in the first place.",
+
+  "faq_q6": "Can nano coating be applied to all types of furniture?",
+  "faq_a6": "Yes, it is suitable for sofas, carpets, mattresses, curtains, chairs, car seats, and all fabric and leather surfaces.",
+
+  "faq_q7": "Does it completely prevent stains?",
+  "faq_a7": "It significantly reduces liquid and stain absorption and makes spills much easier to remove.",
+
+  "faq_q8": "Does the service take a long time?",
+  "faq_a8": "No. The process is fast and depends on item size. Furniture can often be used the same day or shortly after.",
+
+  "faq_q9": "Are there any strong odors after application?",
+  "faq_a9": "No. There are no strong odors, and the material is eco-friendly with no unpleasant residue.",
+
+  "faq_q10": "Is the service suitable for homes and businesses?",
+  "faq_a10": "Yes. We serve homes, offices, hotels, cafés, and restaurants.",
+
+  "faq_q11": "What is the warranty period?",
+  "faq_a11": "We provide a quality warranty for 1.5 years, with nano protection lasting up to 3 years or more.",
+
+  "footer_contact": "Contact us today and enjoy long-lasting protection"
+,
+    "about_title": "About Us",
+  "about_intro": "At Nano Shark, we believe furniture is not just something you use every day — it is an investment in comfort, beauty, and lifestyle. From this belief, Nano Shark was founded to become one of the leading Nano Coating companies in the Gulf region, providing professional solutions to protect furniture and properties using the latest globally certified German nano technologies.",
+
+  "vision_title": "Our Vision",
+  "vision_text": "To be the first choice in the Gulf region for smart and safe furniture protection, and to transform furniture care from temporary cleaning into long-term protection.",
+
+  "mission_title": "Our Mission",
+  "mission_text": "We provide advanced nano solutions that keep furniture clean, protected, and long-lasting, without affecting color or texture, using materials that are safe for children, families, and pets.",
+
+  "why_title": "Why Nano Shark?",
+  "why_list": [
+    "High-quality German Nano Coating technologies",
+    "100% invisible protective layers",
+    "Preserves original color, softness, and appearance",
+    "Protection lasting up to 3 years or more",
+    "Eco-friendly and safe materials",
+    "Quality guarantee and follow-up visits"
+  ],
+
+  "services_title2": "What We Offer",
+  "services_list": [
+    "Deep cleaning and professional drying",
+    "Nano-based furniture protection",
+    "Safe sanitization and disinfection",
+    "Fabric and leather surface protection",
+    "Wood and marble insulation and protection"
+  ],
+
+  "commitment_title": "Our Commitment",
+  "commitment_list": [
+    "Highest quality standards",
+    "Transparency in service",
+    "Precision in execution",
+    "After-service follow-up",
+    "Customer satisfaction above all"
+  ],
+
+  "tagline": "Nano Shark — We protect your furniture, to protect your comfort."
+}
+,
+
+"ar": {
+  "dir": "rtl",
+  "brand_name": "Nano Shark",
+
+  "nav_home": "الرئيسية",
+  "nav_about": "من نحن",
+
+  "hero_title": "نحمي أثاثك بتقنية النانو…",
+  "hero_subtitle": "ليظل نظيفًا، آمنًا، وكأنه جديد لسنوات.",
+  "hero_desc": "حماية ذكية تدوم طويلًا دون أي تغيير في الشكل أو الملمس.",
+
+  "services_title": "خدمات Nano Shark",
+  "services_intro": "في Nano Shark نقدّم حلولًا متكاملة لتنظيف، تعقيم، وحماية الأثاث باستخدام أحدث تقنيات Nano Coating الألمانية.",
+
+  "service1_title": "التنظيف العميق والتجفيف الاحترافي",
+  "service1_desc": "إزالة البقع العميقة، الدهون، والروائح غير المرغوبة مع استعادة مظهر الأثاث وكأنه جديد تمامًا.",
+
+  "service2_title": "حماية النانو (Nano Coating)",
+  "service2_desc": "تطبيق طبقة نانو غير مرئية تمنع امتصاص السوائل والبقع مع الحفاظ على اللون والملمس.",
+
+  "service3_title": "التعقيم والتطهير الآمن",
+  "service3_desc": "تعقيم شامل للقضاء على البكتيريا باستخدام مواد آمنة ومعتمدة.",
+
+  "service4_title": "حماية الأسطح القماشية والجلدية",
+  "service4_desc": "حماية الكنب، السجاد، المراتب، الستائر، الكراسي، ومقاعد السيارات.",
+
+  "service5_title": "عزل وحماية الخشب والرخام",
+  "service5_desc": "حماية الأسطح الصلبة من السوائل والبقع مع الحفاظ على مظهرها الطبيعي.",
+
+    "service6_title": "اتصل نصلك حيثما كنت",
+  "service6_desc": "خدماتنا نقدمها بدقة واحترافية داخل الإمارات العربية المتحدة.",
+  "faq_title": "الأسئلة الشائعة (FAQ)",
+
+  "faq_q1": "ما هو النانو كوتينج؟",
+  "faq_a1": "طبقة حماية غير مرئية تمنع امتصاص السوائل والبقع وتجعل التنظيف أسهل.",
+
+  "faq_q2": "هل يغيّر لون أو ملمس الأثاث؟",
+  "faq_a2": "لا، الطبقة شفافة 100% ولا تؤثر على اللون أو النعومة.",
+
+  "faq_q3": "كم تدوم الحماية؟",
+  "faq_a3": "تدوم حتى 3 سنوات أو أكثر حسب الاستخدام.",
+
+  "faq_q4": "هل آمن للأطفال والحيوانات الأليفة؟",
+  "faq_a4": "نعم، المواد عضوية وآمنة وخالية من أي مواد ضارة.",
+
+  "faq_q5": "ما الفرق بين التنظيف العادي والنانو كوتينج؟",
+  "faq_a5": "التنظيف يزيل الاتساخ فقط، بينما النانو يمنع الاتساخ من الأساس.",
+
+  "faq_q6": "هل مناسب لجميع أنواع الأثاث؟",
+  "faq_a6": "نعم، مناسب لجميع الأسطح القماشية والجلدية.",
+
+  "faq_q7": "هل يمنع البقع تمامًا؟",
+  "faq_a7": "يقلل الامتصاص بدرجة كبيرة جدًا ويجعل الإزالة سهلة.",
+
+  "faq_q8": "هل تستغرق الخدمة وقتًا طويلًا؟",
+  "faq_a8": "لا، التنفيذ سريع وغالبًا يُستخدم الأثاث في نفس اليوم.",
+
+  "faq_q9": "هل توجد روائح بعد التطبيق؟",
+  "faq_a9": "لا توجد روائح نفاذة والمادة صديقة للبيئة.",
+
+  "faq_q10": "هل الخدمة للمنازل والشركات؟",
+  "faq_a10": "نعم، نخدم المنازل، المكاتب، الفنادق، الكافيهات، والمطاعم.",
+
+  "faq_q11": "ما مدة الضمان؟",
+  "faq_a11": "ضمان جودة لمدة عام ونصف مع حماية حتى 3 سنوات أو أكثر.",
+
+  "footer_contact": "تواصل معنا الآن واحصل على حماية تدوم"
+
+  ,
+    "about_title": "من نحن",
+  "about_intro": "في Nano Shark نؤمن أن الأثاث ليس مجرد قطع تُستخدم يوميًا، بل استثمار في الراحة، الجمال، ونمط الحياة. من هذا الإيمان انطلقت Nano Shark لتكون واحدة من الشركات الرائدة في مجال Nano Coating في دول الخليج العربي، مقدّمين حلولًا احترافية لحماية الأثاث والممتلكات باستخدام أحدث تقنيات النانو الألمانية المعتمدة عالميًا.",
+  
+  "vision_title": "رؤيتنا",
+  "vision_text": "أن نكون الخيار الأول في الخليج العربي لحماية الأثاث بتقنيات ذكية وآمنة، وأن نغيّر مفهوم العناية بالأثاث من التنظيف المؤقت إلى الحماية طويلة الأمد.",
+
+  "mission_title": "رسالتنا",
+  "mission_text": "نوفّر لعملائنا حلول نانو متقدمة تحافظ على أثاثهم نظيفًا، محميًا، ويدوم لسنوات، دون التأثير على اللون أو الملمس، وباستخدام مواد آمنة للأطفال، العائلة، والحيوانات الأليفة.",
+
+  "why_title": "لماذا Nano Shark؟",
+  "why_list": [
+    "نستخدم تقنيات Nano Coating ألمانية عالية الجودة",
+    "نطبّق طبقات حماية غير مرئية 100%",
+    "نحافظ على اللون، النعومة، والشكل الأصلي للأثاث",
+    "نقدّم حماية تدوم حتى 3 سنوات أو أكثر",
+    "نعمل بمواد آمنة وصديقة للبيئة",
+    "نوفر ضمان جودة وزيارات متابعة"
+  ],
+
+  "services_title2": "ماذا نقدّم؟",
+
+  "services_list": [
+    "التنظيف العميق والتجفيف الاحترافي",
+    "حماية الأثاث بتقنية النانو",
+    "التعقيم والتطهير الآمن",
+    "حماية الأسطح القماشية والجلدية",
+    "عزل وحماية الخشب والرخام"
+  ],
+
+  "commitment_title": "التزامنا",
+  "commitment_list": [
+    "أعلى معايير الجودة",
+    "الشفافية في الخدمة",
+    "الدقة في التنفيذ",
+    "المتابعة بعد الخدمة",
+    "رضا العميل قبل أي شيء"
+  ],
+
+  "tagline": "Nano Shark — نحمي أثاثك… لنحافظ على راحتك."
+}
+}
+
+
+
